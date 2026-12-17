@@ -1,0 +1,10 @@
+{
+  "name": "sikroyal-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SIK ROYAL online match server (server-authoritative lockstep)",
+  "main": "index.js",
+  "scripts": { "start": "node index.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "ws": "^8.18.0" }
+}
